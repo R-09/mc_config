@@ -2,7 +2,7 @@
 	"badlands_miner_outpost": {
 		"salt": 783,
 		"separation": 12,
-		"spacing": 60
+		"spacing": 50
 	},
 	"badlands_miner_outpost_mineshafts": {
 		"salt": 783,
@@ -22,7 +22,7 @@
 	"desert_structures": {
 		"salt": 239021,
 		"separation": 12,
-		"spacing": 80
+		"spacing": 60
 	},
 	"end_lighthouses": {
 		"salt": 435656543,
@@ -38,7 +38,7 @@
 	"firewatch_towers": {
 		"salt": 123,
 		"separation": 15,
-		"spacing": 50
+		"spacing": 40
 	},
 	"illager_barracks": {
 		"salt": 2059314391,
@@ -63,7 +63,7 @@
 	"jungle_ruins": {
 		"salt": 239021,
 		"separation": 12,
-		"spacing": 80
+		"spacing": 60
 	},
 	"mangrove_witch_hut": {
 		"salt": 594,
@@ -98,17 +98,17 @@
 	"ruin_town": {
 		"salt": 39043,
 		"separation": 30,
-		"spacing": 72
+		"spacing": 62
 	},
 	"shrine_tower": {
 		"salt": 78409300,
-		"separation": 100,
-		"spacing": 150
+		"separation": 85,
+		"spacing": 110
 	},
 	"shrines": {
 		"salt": 78409300,
 		"separation": 26,
-		"spacing": 70
+		"spacing": 60
 	},
 	"small_cave_structures": {
 		"salt": 79984849,
@@ -117,18 +117,18 @@
 	},
 	"stray_big_structures": {
 		"salt": 709971604,
-		"separation": 70,
-		"spacing": 150
+		"separation": 50,
+		"spacing": 100
 	},
 	"swamp_structure": {
 		"salt": 3042970,
 		"separation": 20,
-		"spacing": 80
+		"spacing": 60
 	},
 	"taverns": {
 		"salt": 783,
 		"separation": 30,
-		"spacing": 50
+		"spacing": 40
 	},
 	"trident_trial_monument": {
 		"salt": 69846574,
